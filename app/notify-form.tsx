@@ -14,8 +14,8 @@ export default function NotifyForm() {
     return (
       <>
         <p className="notify__body">
-          The list opens closer to publication. Until then, the announcement goes out on
-          LinkedIn and Medium — follow either and you won&rsquo;t miss it.
+          The Audible and Barnes &amp; Noble editions are still to come. Those announcements
+          go out on LinkedIn and Medium — follow either and you won&rsquo;t miss them.
         </p>
         <div className="notify__links">
           <a
@@ -57,7 +57,8 @@ export default function NotifyForm() {
   return (
     <>
       <p className="notify__body">
-        One email when the book goes live, one when the audiobook lands. Nothing else.
+        One email when the audiobook lands, one if the book turns up anywhere new. Nothing
+        else.
       </p>
       <form className="notify__form" onSubmit={onSubmit}>
         <label className="skip-link" htmlFor="notify-email">

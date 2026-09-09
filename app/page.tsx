@@ -199,8 +199,8 @@ export default function Home() {
               <p className="eyebrow">Where to Buy</p>
               <h2 className="serif section-title">{BUY_HEADLINE}</h2>
               <p className="buy__note">
-                Paperback, hardcover, and Kindle edition. Audiobook and Barnes &amp; Noble to
-                follow.
+                Paperback and Kindle edition, out now on Amazon. Audiobook and Barnes &amp;
+                Noble to follow.
               </p>
               <div className="buy__list">
                 {RETAILERS.map((retailer) => {
@@ -226,14 +226,12 @@ export default function Home() {
                   );
                 })}
               </div>
-              <p className="mono buy__isbn">
-                ISBN (paperback) {SITE.isbn} · retailer links pending
-              </p>
+              <p className="mono buy__isbn">ISBN (paperback) {SITE.isbn}</p>
             </div>
 
             <div id="notify" className="notify">
-              <p className="notify__eyebrow">Publication List</p>
-              <h3 className="serif notify__title">Know the day it&rsquo;s available</h3>
+              <p className="notify__eyebrow">Still to Come</p>
+              <h3 className="serif notify__title">Know when the audiobook lands</h3>
               <NotifyForm />
             </div>
           </div>

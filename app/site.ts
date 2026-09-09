@@ -22,7 +22,7 @@ export const SITE = {
  */
 export type BuyStatus = "Coming soon" | "Pre-order" | "Available now";
 
-export const BUY_STATUS = "Coming soon" as BuyStatus;
+export const BUY_STATUS = "Available now" as BuyStatus;
 
 export const BUY_HEADLINE =
   BUY_STATUS === "Available now" ? "Available now" : "Publishing in 2026";
@@ -61,8 +61,8 @@ export const RETAILERS: {
   url?: string;
   status?: string;
 }[] = [
-  { name: "Amazon, paperback & hardcover" },
-  { name: "Kindle edition" },
+  { name: "Amazon paperback", url: "https://www.amazon.com/dp/B0HJ6FCFYN" },
+  { name: "Kindle edition", url: "https://www.amazon.com/dp/B0HJ6JQ13B" },
   { name: "Audible audiobook", status: "Planned" },
   { name: "Barnes & Noble", status: "Planned" },
 ];
