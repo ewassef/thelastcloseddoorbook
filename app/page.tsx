@@ -199,8 +199,8 @@ export default function Home() {
               <p className="eyebrow">Where to Buy</p>
               <h2 className="serif section-title">{BUY_HEADLINE}</h2>
               <p className="buy__note">
-                Paperback and Kindle edition, out now on Amazon. Audiobook and Barnes &amp;
-                Noble to follow.
+                Paperback, Kindle and audiobook, all out now. ElevenReader, Spotify and
+                Barnes &amp; Noble to follow.
               </p>
               <div className="buy__list">
                 {RETAILERS.map((retailer) => {
@@ -231,7 +231,7 @@ export default function Home() {
 
             <div id="notify" className="notify">
               <p className="notify__eyebrow">Still to Come</p>
-              <h3 className="serif notify__title">Know when the audiobook lands</h3>
+              <h3 className="serif notify__title">Know when it reaches your shelf</h3>
               <NotifyForm />
             </div>
           </div>
