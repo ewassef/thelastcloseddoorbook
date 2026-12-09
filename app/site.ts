@@ -65,7 +65,11 @@ export const RETAILERS: {
   { name: "Kindle edition", url: "https://www.amazon.com/dp/B0HJ6JQ13B" },
   { name: "Audible audiobook", url: "https://www.audible.com/pd/B0HV2DL1BJ" },
   { name: "ElevenReader", status: "Coming soon" },
-  { name: "Spotify audiobook", status: "Coming soon" },
+  {
+    name: "Spotify audiobook",
+    url: "https://open.spotify.com/show/2esjabW2YFjhgJNn6XDhUe",
+    status: "Dec 15, 2026",
+  },
   { name: "Barnes & Noble", status: "Planned" },
 ];
 

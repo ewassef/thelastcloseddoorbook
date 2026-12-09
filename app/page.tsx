@@ -199,13 +199,14 @@ export default function Home() {
               <p className="eyebrow">Where to Buy</p>
               <h2 className="serif section-title">{BUY_HEADLINE}</h2>
               <p className="buy__note">
-                Paperback, Kindle and audiobook, all out now. ElevenReader, Spotify and
-                Barnes &amp; Noble to follow.
+                Paperback, Kindle and the Audible audiobook are out now. The Spotify
+                audiobook releases December 15; ElevenReader and Barnes &amp; Noble
+                follow.
               </p>
               <div className="buy__list">
                 {RETAILERS.map((retailer) => {
                   const status = retailer.status ?? BUY_STATUS;
-                  if (retailer.status) {
+                  if (retailer.status && !retailer.url) {
                     return (
                       <div key={retailer.name} className="buy__row buy__row--planned">
                         <span className="buy__name">{retailer.name}</span>
