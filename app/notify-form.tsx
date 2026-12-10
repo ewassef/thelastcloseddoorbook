@@ -14,9 +14,9 @@ export default function NotifyForm() {
     return (
       <>
         <p className="notify__body">
-          The Spotify audiobook releases December 15; ElevenReader and Barnes &amp;
-          Noble are still to come. Those announcements go out on LinkedIn and Medium —
-          follow either and you won&rsquo;t miss them.
+          The Spotify audiobook releases December 15, and a Barnes &amp; Noble edition
+          is still to come. Those announcements go out on LinkedIn and Medium — follow
+          either and you won&rsquo;t miss them.
         </p>
         <div className="notify__links">
           <a

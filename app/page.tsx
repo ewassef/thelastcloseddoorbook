@@ -199,9 +199,8 @@ export default function Home() {
               <p className="eyebrow">Where to Buy</p>
               <h2 className="serif section-title">{BUY_HEADLINE}</h2>
               <p className="buy__note">
-                Paperback, Kindle and the Audible audiobook are out now. The Spotify
-                audiobook releases December 15; ElevenReader and Barnes &amp; Noble
-                follow.
+                Paperback, Kindle, Audible and ElevenReader are out now. The Spotify
+                audiobook releases December 15; a Barnes &amp; Noble edition follows.
               </p>
               <div className="buy__list">
                 {RETAILERS.map((retailer) => {
